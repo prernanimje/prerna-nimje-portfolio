@@ -1,0 +1,146 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3535 >>
+stream
+BT
+/F1 9.5 Tf
+40 765 Td
+13.5 TL
+/F1 15 Tf
+(PRERNA NIMJE) Tj
+T*
+/F1 9.5 Tf
+(Data Analyst | SQL | Python | Power BI | PostgreSQL) Tj
+T*
+(Pune, Maharashtra, India | prernanimje5@gmail.com) Tj
+T*
+(GitHub: github.com/prernanimje | LinkedIn: linkedin.com/in/prerna-nimje) Tj
+T*
+(--------------------------------------------------------------------------------) Tj
+T*
+T*
+/F1 11 Tf
+(PROFESSIONAL SUMMARY) Tj
+T*
+/F1 9.5 Tf
+(Technology professional with a B.Tech in Computer Science and Engineering \(CGPA 8.01/10\)) Tj
+T*
+(transitioning into Data Analytics and Business Intelligence. Experienced in full-stack) Tj
+T*
+(development, relational schema optimization, Python data processing, SQL pipelines,) Tj
+T*
+(and Power BI executive dashboard storytelling. Proven ability to analyze large-scale) Tj
+T*
+(financial datasets \(6.36M+ records\) and translate raw data into business decisions.) Tj
+T*
+() Tj
+T*
+T*
+/F1 11 Tf
+(PRIMARY TECHNICAL SKILLS) Tj
+T*
+/F1 9.5 Tf
+(* Data Analytics: SQL, PostgreSQL, Python, Pandas, Data Cleaning, EDA, Power BI, Dashboards) Tj
+T*
+(* Databases: PostgreSQL, MySQL, SQLite, Relational Modeling, Indexing, View Optimization) Tj
+T*
+(* Programming: SQL, Python, TypeScript, JavaScript, Java) Tj
+T*
+(* Tools & AI: Power BI, FastAPI, Django REST, React.js, Next.js, Git, Docker, Gemini API) Tj
+T*
+() Tj
+T*
+T*
+/F1 11 Tf
+(FEATURED PROJECTS) Tj
+T*
+/F1 9.5 Tf
+(Arithpipe AI - AI-Powered Financial & Data Analysis Dashboard \(arithpipe-ai-gnun.vercel.app\)) Tj
+T*
+(* Automated dataset preprocessing with Pandas and natural language filtering via Gemini API.) Tj
+T*
+(Cloud Cost Optimization Platform \(cloudptimization.vercel.app\)) Tj
+T*
+(* Processed telemetry metrics to model resource usage and generated rightsizing recommendations.) Tj
+T*
+(BankSight AI - Banking Transaction Analytics & Fraud Intelligence Platform \(Ongoing\)) Tj
+T*
+(* Analyzed 6,362,620 transactions using PaySim synthetic financial dataset in PostgreSQL.) Tj
+T*
+(* Identified that 100% of 8,213 fraud cases concentrated in TRANSFER and CASH_OUT types.) Tj
+T*
+(* Built exploratory rule-based risk priority tiers capturing 86.4% of fraud in top 14% queue.) Tj
+T*
+() Tj
+T*
+T*
+/F1 11 Tf
+(PROFESSIONAL EXPERIENCE) Tj
+T*
+/F1 9.5 Tf
+(Software Developer - Indian Market Event & Promotion \(Mar 2026 - Present\)) Tj
+T*
+(* Engineered full-stack web applications, operational portals, and reporting dashboards.) Tj
+T*
+(* Built enterprise operations management interfaces with PostgreSQL and SQLite backends.) Tj
+T*
+(* Automated assessment management pipelines, registration, and digital certification workflows.) Tj
+T*
+(* Optimized database queries and bundle delivery, improving application load performance by ~35%.) Tj
+T*
+() Tj
+T*
+(Data & Software Engineering Intern - Arithwise Solutions \(Jan 2026 - Feb 2026\)) Tj
+T*
+(* Managed and optimized relational database schemas and indexed high-volume query endpoints.) Tj
+T*
+(* Applied Python and SQL data cleaning to standardize formats across customer records.) Tj
+T*
+(* Built interactive Power BI dashboards translating complex data into stakeholder insights.) Tj
+T*
+() Tj
+T*
+T*
+/F1 11 Tf
+(EDUCATION & CERTIFICATIONS) Tj
+T*
+/F1 9.5 Tf
+(* B.Tech in Computer Science and Engineering - KDK College of Engineering, Nagpur \(2024\)) Tj
+T*
+(  CGPA: 8.01 / 10.0) Tj
+T*
+(* Full Stack Web Development - LinkedIn Learning \(2024\)) Tj
+T*
+(* Java Full Stack Developer & DSA - Bootcoding Pvt. Ltd. \(2024\)) Tj
+T*
+(* Leadership: Joint Secretary, Dept. of CSE; Vice-Captain, School Cricket Team \(+60% win rate\)) Tj
+T*
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000003828 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3898
+%%EOF
