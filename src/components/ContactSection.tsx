@@ -31,22 +31,66 @@ export default function ContactSection({ onOpenResume }: ContactSectionProps) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
+  const [submitError, setSubmitError] = useState<string | null>(null);
+
   const copyToClipboard = (text: string) => {
     navigator.clipboard.writeText(text);
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2000);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (formState.honeypot) return; // bot detected
 
     setIsSubmitting(true);
-    // Simulate instantaneous email dispatch
-    setTimeout(() => {
-      setIsSubmitting(false);
+    setSubmitError(null);
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/prernanimje.work@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json",
+        },
+        body: JSON.stringify({
+          Name: formState.name,
+          Email: formState.email,
+          Subject: formState.subject || "Portfolio Contact Form Inquiry",
+          Message: formState.message,
+          _subject: `Portfolio Message from ${formState.name}: ${formState.subject || "General Inquiry"}`,
+          _replyto: formState.email,
+          _template: "table",
+          _captcha: "false",
+        }),
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.success !== "false") {
+        setIsSubmitted(true);
+      } else {
+        // Fallback: direct mailto trigger
+        const mailtoLink = `mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(
+          formState.subject || "Portfolio Inquiry"
+        )}&body=${encodeURIComponent(
+          `From: ${formState.name} (${formState.email})\n\n${formState.message}`
+        )}`;
+        window.location.href = mailtoLink;
+        setIsSubmitted(true);
+      }
+    } catch {
+      // Offline / network fallback to mailto
+      const mailtoLink = `mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(
+        formState.subject || "Portfolio Inquiry"
+      )}&body=${encodeURIComponent(
+        `From: ${formState.name} (${formState.email})\n\n${formState.message}`
+      )}`;
+      window.location.href = mailtoLink;
       setIsSubmitted(true);
-    }, 800);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -244,7 +288,10 @@ export default function ContactSection({ onOpenResume }: ContactSectionProps) {
                     className="w-full py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 dark:bg-sky-500 dark:text-slate-950 dark:hover:bg-sky-400 transition-all flex items-center justify-center gap-2 shadow-lg shadow-sky-500/25 disabled:opacity-50"
                   >
                     {isSubmitting ? (
-                      <span>Sending message...</span>
+                      <span className="flex items-center gap-2">
+                        <span className="w-3.5 h-3.5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
+                        <span>Sending message to Prerna...</span>
+                      </span>
                     ) : (
                       <>
                         <Send className="w-4 h-4" />
@@ -252,6 +299,16 @@ export default function ContactSection({ onOpenResume }: ContactSectionProps) {
                       </>
                     )}
                   </button>
+
+                  <p className="text-[11px] text-center text-neutral-500 pt-1">
+                    Delivers directly to <strong className="text-neutral-700 dark:text-neutral-300 font-medium">prernanimje.work@gmail.com</strong>. Or send via your{" "}
+                    <a
+                      href={`mailto:${PERSONAL_INFO.email}?subject=Portfolio%20Inquiry`}
+                      className="text-sky-600 dark:text-sky-400 hover:underline font-semibold"
+                    >
+                      Email App &rarr;
+                    </a>
+                  </p>
                 </form>
               )}
             </div>
